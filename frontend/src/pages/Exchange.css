@@ -1,0 +1,16 @@
+.request-card {
+  border-left: 4px solid var(--border);
+  background: var(--bg-card);
+}
+
+.request-card:hover {
+  border-left-color: var(--accent);
+}
+
+.request-message {
+  padding: 10px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  font-style: italic;
+  color: var(--text-secondary);
+}

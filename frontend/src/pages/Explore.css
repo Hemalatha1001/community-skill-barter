@@ -1,0 +1,18 @@
+.explore-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.explore-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.match-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.match-card .tag {
+  align-self: flex-start;
+}

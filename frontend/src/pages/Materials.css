@@ -1,0 +1,11 @@
+.material-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.material-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}

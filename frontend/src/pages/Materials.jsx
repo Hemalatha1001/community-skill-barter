@@ -32,7 +32,7 @@ export default function Materials() {
   const [uploading, setUploading] = useState(false);
 
   const downloadFile = (id, fileName) => {
-    const baseUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+    const baseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
     window.open(`${baseUrl}/api/materials/${id}/download`, '_blank');
   };
 
